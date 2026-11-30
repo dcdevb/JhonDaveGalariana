@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Jhon Dave Galariana!
 
-### 9. 💻 Bachelor of Science in Information Technology Student
+### 💻 Bachelor of Science in Information Technology Student
 
 ---
 
