@@ -21,7 +21,7 @@ I am Jhon Dave Galariana, a Bachelor of Science in Information Technology studen
 
 ## 🏆 Certifications
 
-- 📜 [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate]([https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=59518478FC818CD7898E743EDDEC09363A91B3DAA9483A409EDAB295FF148DF6)
+- 📜 [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=59518478FC818CD7898E743EDDEC09363A91B3DAA9483A409EDAB295FF148DF6)
 - 📜 [Oracle Cloud Data Management 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=C46E09283D04D5E85C4B57AF114E5F586D38E49A309BF437A0B9B603420FCF59)
 - 📜 [Oracle Cloud Infrastructure 2026 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=59518478FC818CD7898E743EDDEC09363A91B3DAA9483A409EDAB295FF148DF6)
 - 📜 [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/ec6d01b9bdbb480785ce2c751023d859)
