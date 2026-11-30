@@ -1,12 +1,12 @@
 # 👋 Hello, I'm Jhon Dave Galariana!
 
-### 💻 BSIT Student | Aspiring Software Developer | Tech Enthusiast
+### 9. 💻 Bachelor of Science in Information Technology Student
 
 ---
 
 ## 🙋‍♂️ About Me
 
-I am Jhon Dave Galariana, a Bachelor of Science in Information Technology student at **New Era University**. I have an interest in programming, web development, and database management. I enjoy learning new technologies, solving problems, and developing solutions that make tasks easier and more efficient.
+I am Jhon Dave Galariana, a Bachelor of Science in Information Technology student at **New Era University**. I'm interested in programming, web development, and database management. I enjoy learning new technologies, solving problems, and developing solutions that make tasks easier and more efficient.
 
 - 🎓 Currently pursuing a BS in Information Technology.
 - 💡 Interested in software development and database management.
