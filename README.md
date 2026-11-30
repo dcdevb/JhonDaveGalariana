@@ -7,7 +7,7 @@ I am Jhon Dave Galariana, a Bachelor of Science in Information Technology studen
 ## Education
 
 **Bachelor of Science in Information Technology (BSIT)**  
-New Era University  
+[New Era University  ](https://neu.edu.ph/main/)
 Present
 
 ## Certifications
